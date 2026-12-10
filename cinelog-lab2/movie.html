@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Тихий маяк | CineLog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top" id="top">
+    <a href="index.html"><img src="logo.svg" alt="CineLog" width="140" height="36"></a>
+    <nav id="main-menu" aria-label="Головне меню"><a href="index.html">Головна</a><a href="movie.html" aria-current="page">Фільм</a><a href="diary.html">Щоденник</a><a href="register.html">Реєстрація</a></nav>
+  </header>
+  <main>
+    <article>
+      <h1>Тихий маяк</h1>
+      <aside class="rating" aria-label="Оцінка"><strong>8.4</strong> з 10</aside>
+      <img class="poster" src="poster1.svg" alt="Постер фільму «Тихий маяк»" width="200" height="280">
+      <p>Доглядач маяка отримує листи, надіслані двадцять років тому, і намагається знайти їхнього автора.</p>
+      <h2>Жанри</h2>
+      <ul><li>Драма</li><li>Детектив</li></ul>
+    </article>
+    <section class="clear" aria-labelledby="review">
+      <h2 id="review">Ваша рецензія</h2>
+      <form action="#" method="post">
+        <label for="score">Оцінка</label>
+        <input type="number" id="score" name="score" min="1" max="10" required>
+        <label for="text">Текст</label>
+        <textarea id="text" name="text" rows="4" required></textarea>
+        <button type="submit">Опублікувати</button>
+      </form>
+    </section>
+  </main>
+  <footer>CineLog, лабораторна робота. Зубрій Богдан, КМ-41</footer>
+  <a class="to-top" href="#top" aria-label="Нагору">↑</a>
+</body>
+</html>

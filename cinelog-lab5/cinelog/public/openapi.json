@@ -1,0 +1,23 @@
+{
+  "openapi": "3.0.3",
+  "info": { "title": "CineLog API", "version": "1.0.0" },
+  "paths": {
+    "/api/movies": { "get": { "summary": "Пошук або популярні фільми (проксі TMDB)",
+      "parameters": [{ "name": "query", "in": "query", "schema": { "type": "string" } }, { "name": "page", "in": "query", "schema": { "type": "integer" } }],
+      "responses": { "200": { "description": "JSON від TMDB" }, "502": { "description": "TMDB недоступний" } } } },
+    "/api/reviews": { "get": { "summary": "Рецензії по 5 штук",
+      "parameters": [{ "name": "movieId", "in": "query", "schema": { "type": "integer" } }, { "name": "page", "in": "query", "schema": { "type": "integer", "default": 1 } }],
+      "responses": { "200": { "description": "{ reviews: [...], hasMore: boolean }" }, "400": { "description": "Невірні параметри" } } } },
+    "/api/entries/export": { "get": { "summary": "Щоденник у CSV (потрібен вхід)",
+      "responses": { "200": { "description": "CSV-файл" }, "401": { "description": "Немає входу" } } } },
+    "/api/admin/users": { "get": { "summary": "Список користувачів (адмін)",
+      "responses": { "200": { "description": "Масив користувачів" }, "403": { "description": "Заборонено" } } } },
+    "/api/admin/users/{id}": { "patch": { "summary": "Заблокувати або розблокувати користувача (адмін)",
+      "parameters": [{ "name": "id", "in": "path", "required": true, "schema": { "type": "integer" } }],
+      "requestBody": { "required": true, "content": { "application/json": { "schema": { "type": "object", "properties": { "blocked": { "type": "boolean" } } } } } },
+      "responses": { "200": { "description": "OK" }, "400": { "description": "Невірний запит" }, "403": { "description": "Заборонено" } } } },
+    "/api/admin/reviews/{id}": { "delete": { "summary": "Видалити рецензію (адмін)",
+      "parameters": [{ "name": "id", "in": "path", "required": true, "schema": { "type": "integer" } }],
+      "responses": { "200": { "description": "OK" }, "403": { "description": "Заборонено" } } } }
+  }
+}

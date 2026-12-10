@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Щоденник | CineLog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top" id="top">
+    <a href="index.html"><img src="logo.svg" alt="CineLog" width="140" height="36"></a>
+    <nav id="main-menu" aria-label="Головне меню"><a href="index.html">Головна</a><a href="movie.html">Фільм</a><a href="diary.html" aria-current="page">Щоденник</a><a href="register.html">Реєстрація</a></nav>
+  </header>
+  <main>
+    <h1>Мій щоденник</h1>
+    <form id="add-form">
+      <label for="title">Назва фільму</label>
+      <input type="text" id="title">
+      <label for="status">Статус</label>
+      <select id="status"><option>Хочу подивитись</option><option>Переглянув</option></select>
+      <button type="submit">Додати</button>
+    </form>
+    <form id="actions-form">
+      <label for="action">Дія зі списком</label>
+      <select id="action">
+        <option value="count">Порахувати фільми</option>
+        <option value="mark-all">Позначити всі переглянутими</option>
+        <option value="remove-last">Видалити останній</option>
+      </select>
+      <button type="submit">Виконати</button>
+    </form>
+    <p id="diary-message" role="status"></p>
+    <div class="scroll">
+      <table>
+        <caption>Фільми у моїх списках</caption>
+        <thead><tr><th scope="col">Фільм</th><th scope="col">Статус</th><th scope="col">Оцінка</th><th scope="col">Дата</th></tr></thead>
+        <tbody><tr><td>Тихий маяк</td><td>Переглянув</td><td>9</td><td>12.11.2026</td></tr><tr><td>Останній трамвай</td><td>Хочу подивитись</td><td>—</td><td>—</td></tr><tr><td>Паперовий кит</td><td>Переглянув</td><td>7</td><td>28.11.2026</td></tr></tbody>
+      </table>
+    </div>
+  </main>
+  <footer>CineLog, лабораторна робота. Зубрій Богдан, КМ-41</footer>
+  <a class="to-top" href="#top" aria-label="Нагору">↑</a>
+  <script src="script.js" defer></script>
+</body>
+</html>

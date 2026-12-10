@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Реєстрація | CineLog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top" id="top">
+    <a href="index.html"><img src="logo.svg" alt="CineLog" width="140" height="36"></a>
+    <nav id="main-menu" aria-label="Головне меню"><a href="index.html">Головна</a><a href="movie.html">Фільм</a><a href="diary.html">Щоденник</a><a href="register.html" aria-current="page">Реєстрація</a></nav>
+  </header>
+  <main>
+    <h1>Реєстрація</h1>
+    <form id="register-form" action="#" method="post" novalidate>
+      <label for="login">Логін</label>
+      <input type="text" id="login" name="login" minlength="3" required>
+      <small class="error" id="login-error" aria-live="polite"></small>
+      <label for="email">Пошта</label>
+      <input type="email" id="email" name="email" required>
+      <small class="error" id="email-error" aria-live="polite"></small>
+      <label for="password">Пароль</label>
+      <input type="password" id="password" name="password" minlength="8" required>
+      <small class="error" id="password-error" aria-live="polite"></small>
+      <label for="genre">Улюблений жанр</label>
+      <select id="genre" name="genre"><option>Драма</option><option>Комедія</option><option>Фантастика</option></select>
+      <label><input type="checkbox" name="rules" required> Погоджуюся з правилами</label>
+      <button type="submit">Зареєструватися</button>
+      <p id="register-message" role="status"></p>
+    </form>
+    <h2>Вхід</h2>
+    <p>Тестовий акаунт: admin / cinelog123</p>
+    <form id="login-form">
+      <label for="user">Логін</label>
+      <input type="text" id="user" autocomplete="username">
+      <label for="pass">Пароль</label>
+      <input type="password" id="pass" autocomplete="current-password">
+      <button type="submit">Увійти</button>
+      <p id="login-message" role="status"></p>
+    </form>
+  </main>
+  <footer>CineLog, лабораторна робота. Зубрій Богдан, КМ-41</footer>
+  <a class="to-top" href="#top" aria-label="Нагору">↑</a>
+  <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Головна | CineLog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top" id="top">
+    <a href="index.html"><img src="logo.svg" alt="CineLog" width="140" height="36"></a>
+    <nav id="main-menu" aria-label="Головне меню"><a href="index.html" aria-current="page">Головна</a><a href="movie.html">Фільм</a><a href="diary.html">Щоденник</a><a href="register.html">Реєстрація</a></nav>
+  </header>
+  <main>
+    <h1>Що подивитися сьогодні</h1>
+    <div class="scroll">
+      <img src="banner.svg" alt="Розділи: фільм тижня, щоденник, реєстрація" width="900" height="200" usemap="#sections">
+    </div>
+    <map name="sections">
+      <area shape="rect" coords="0,0,300,200" href="movie.html" alt="Фільм тижня">
+      <area shape="rect" coords="300,0,600,200" href="diary.html" alt="Мій щоденник">
+      <area shape="rect" coords="600,0,900,200" href="register.html" alt="Реєстрація">
+    </map>
+    <div class="layout">
+      <section aria-labelledby="popular">
+        <h2 id="popular">Популярні фільми</h2>
+        <div class="grid">
+        <article class="card">
+          <span class="badge">Нове</span>
+          <a href="movie.html"><img src="poster1.svg" alt="Постер фільму «Тихий маяк»" width="200" height="280"></a>
+          <h3>Тихий маяк</h3>
+        </article>
+        <article class="card">
+          
+          <a href="movie.html"><img src="poster2.svg" alt="Постер фільму «Останній трамвай»" width="200" height="280"></a>
+          <h3>Останній трамвай</h3>
+        </article>
+        <article class="card">
+          
+          <a href="movie.html"><img src="poster3.svg" alt="Постер фільму «Паперовий кит»" width="200" height="280"></a>
+          <h3>Паперовий кит</h3>
+        </article>
+        <article class="card">
+          
+          <a href="movie.html"><img src="poster4.svg" alt="Постер фільму «Північ о сьомій»" width="200" height="280"></a>
+          <h3>Північ о сьомій</h3>
+        </article>
+        </div>
+      </section>
+      <aside aria-labelledby="fresh">
+        <h2 id="fresh">Свіжі рецензії</h2>
+        <ul>
+          <li>Олена: «Тихий маяк», 9/10</li>
+          <li>Максим: «Паперовий кит», 7/10</li>
+        </ul>
+        <h2>Топ тижня</h2>
+        <ol><li>Тихий маяк</li><li>Північ о сьомій</li><li>Паперовий кит</li></ol>
+      </aside>
+    </div>
+  </main>
+  <footer>CineLog, лабораторна робота. Зубрій Богдан, КМ-41</footer>
+  <a class="to-top" href="#top" aria-label="Нагору">↑</a>
+</body>
+</html>
